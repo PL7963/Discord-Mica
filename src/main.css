@@ -104,53 +104,53 @@
   --status-panel: var(--light-status-panel);
 }
 
-.app__160d8,
-.bg__960e4,
-.appMount__51fd7,
-.wrapper_ef3116,
-.container__133bf, .tabBody__133bf, .bg__960e4, .app__160d8, .appMount__51fd7, /* BASE */
-.chat_f75fb0,
-.chatContent_f75fb0, /*Server Chat*/
-.privateChannels_e6b769, .scroller__99e7c, .privateChannels_e6b769, /*DMs Sidebar*/
-.container__7d20c, .nowPlayingColumn__133bf, .themed__9293f, /*DMs misc*/
-.container__7d20c,
-.container__133bf,
-.container__2637a, .sidebar__5e434, .sidebar__5e434:after, .wrapper_ef3116 /*Server Sidebar*/,
-.visual-refresh .clickable_f37cb1, .visual-refresh .hasBanner_f37cb1 .header_f37cb1, /*Server name*/
-:where(.visual-refresh) .themedBackground__74017, /*Server Textarea*/
-.visual-refresh .container_f369db, /* Forum */
-.panels__5e434, .container__37e49, /*User Profile*/
-.scroller__23746, .container__551b0, .theme-light .gradient_e9ef78, .backdrop__8a7fc /*Discovery*/,
-.visual-refresh .contentRegionScroller__23e6b, .visual-refresh .sidebarRegionScroller__23e6b, .visual-refresh .standardSidebarView__23e6b, .contentRegion__23e6b, .layer__960e4 /*Settings*/, 
-.fieldList_a27e58,
-.children__9293f:after,
-.wrapper_d852db, .wrapper_fc8177 /* Skeleton loading */,
-.visual-refresh .content__908e2 /*Divider*/,
-.chatGradient__36d07, .chatTypingGradientNotAtBottom__36d07, .chatTypingGradientAtBottom__36d07 /* Chatbox gradient */,
-.container__7641b /* Thread member list */,
-.channelChatWrapper_cb9592, .wrapper_cb9592 /* Voice Chat message panel */ {
+.app_QbT-Jy,
+.bg_Fd0FEH,
+.appMount_gEkNtR,
+.wrapper_5dqHTG,
+.container_zrUwGA, .tabBody_zrUwGA, .bg_Fd0FEH, .app_QbT-Jy, .appMount_gEkNtR, /* BASE */
+.chat_z_gUBg,
+.chatContent_z_gUBg, /*Server Chat*/
+.privateChannels_u88IQl, .scroller_Bce46W, .privateChannels_u88IQl, /*DMs Sidebar*/
+.container_GNEh_C, .nowPlayingColumn_zrUwGA, .themed_ybUK7Z, /*DMs misc*/
+.container_GNEh_C,
+.container_zrUwGA,
+.container_H5ozaj, .sidebar_pog62O, .sidebar_pog62O:after, .wrapper_5dqHTG /*Server Sidebar*/,
+.visual-refresh .clickable_f37cb1, .visual-refresh .hasBanner_XH4OpX .header_XH4OpX, /*Server name*/
+:where(.visual-refresh) .themedBackground_2x8-Qn, /*Server Textarea*/
+.visual-refresh .container_BkGrJJ, /* Forum */
+.panels_pog62O, .container_g6VwXp, /*User Profile*/
+.scroller_jkJlMe, .container_GQJi50, .theme-light .gradient_-6JdM0, .backdrop_Y0eJLL /*Discovery*/,
+.visual-refresh .contentRegionScroller_jnk11m, .visual-refresh .sidebarRegionScroller_jnk11m, .visual-refresh .standardSidebarView_jnk11m, .contentRegion_jnk11m, .layer_Fd0FEH /*Settings*/, 
+.fieldList_a9178b,
+.children_ybUK7Z:after,
+.wrapper_gFyPwI, .wrapper_oITdBA /* Skeleton loading */,
+.visual-refresh .content_4TfzT5 /*Divider*/,
+.chatGradient_8AE1Qq, .chatTypingGradientNotAtBottom_8AE1Qq, .chatTypingGradientAtBottom_8AE1Qq /* Chatbox gradient */,
+.container_UPjGEs /* Thread member list */,
+.channelChatWrapper_hbKzX7, .wrapper_hbKzX7 /* Voice Chat message panel */ {
   background-color: transparent !important;
   background: transparent !important;
 }
 
 
 /*Server*/
-.channelTextArea_f75fb0 {
+.channelTextArea_z_gUBg {
   background-color: var(--channeltextarea-background);
 }
 
 /*Buttons*/
-.lookFilled__201d5 .colorBrand__201d5 {
+.lookFilled_9OQtot .colorBrand_9OQtot {
   background-color: var(--accent);
   color: var(--accent-font);
 }
-.lookFilled__201d5 .colorBrand__201d5:hover {
+.lookFilled_9OQtot .colorBrand_9OQtot:hover {
   background-color: var(--accent-hovered);
 }
-.lookFilled__201d5 .colorBrand__201d5:disabled{
+.lookFilled_9OQtot .colorBrand_9OQtot:disabled{
   background-color: var(--accent-hovered);
 }
-.lookFilled__201d5 .colorPrimary__201d5, .lookFilled__201d5 .colorPrimary__201d5:disabled {
+.lookFilled_9OQtot .colorPrimary_9OQtot, .lookFilled_9OQtot .colorPrimary_9OQtot:disabled {
   background-color: var(--button);
   color: var(--button-font-color);
   outline: solid var(--button-border) 1.5px;
@@ -165,26 +165,26 @@
 }
 
 /*Special Flyout*/
-.messagesPopoutWrap_e8b59c,
+.messagesPopoutWrap_6bgemo,
 .container__2692d,
-.container_fc561d,
-.contentWrapper__08434,
-.header_fed6d3,
-.wrapper_d852db,
-.popout_a16aea,
-.wrapper_c0e32c,
-.quickswitcher_ac6cb0,
+.container__9497c,
+.contentWrapper_58b0l2,
+.header_rfDq2B,
+.wrapper_gFyPwI,
+.popout_uFkqU2,
+.wrapper_-sZhZn,
+.quickswitcher_a1DYes,
 .vc-notification-root,
-.container_b7f4b4, .reactors_b7f4b4,
-.emojiRow_e7d73e .emojiAliasInput_e7d73e .emojiInput_e7d73e,
+.container_quI2qP, .reactors_quI2qP,
+.emojiRow_XTvD56 .emojiAliasInput_e7d73e .emojiInput_e7d73e,
 .main__949ab,
 .streamPreview__6da2d,
-.menu_c1e9c4 /* Context menu */ {
+.menu_M3qk4j /* Context menu */ {
   background-color: var(--flyout);
 }
 
 /*Thread*/
-.container__01ae2 {
+.container_FrbQJp {
   background-color: rgba(var(--layer1),0.05);
 }
 
@@ -192,55 +192,55 @@
 .overlayBackground_c69a7b {
   background-color: var(--dm-about);
 }
-.resizeHandle__01ae2 {
+.resizeHandle_FrbQJp {
   width: 0px;
 }
-.container__0f2e8 { /*Server Activity Status*/
+.container_g7esM5 { /*Server Activity Status*/
   background-color: var(--background-primary);
   outline: solid 1px rgba(255,255,255,0.1);
 }
-.scroller_ac6cb0 { /*Global search*/
+.scroller_a1DYes { /*Global search*/
   border-radius: 5px;
   margin-right: 0px;
 }
-.form_f75fb0 {
+.form_z_gUBg {
   margin-top: 0;
 }
-.jumpToPresentBar__0f481 {
+.jumpToPresentBar_j9Vvzj {
   padding-bottom: 0;
 }
-.lottieIcon__5eb9b.buttonIcon_e131a9 { /* VoiceChat Soundboard icon */
+.lottieIcon_69Onuk.buttonIcon_9U6LUN { /* VoiceChat Soundboard icon */
     --__lottieIconColor: white !important;
 }
-.container_e131a9 { /* VoiceChat border radius */
+.container_9U6LUN { /* VoiceChat border radius */
     border-radius: 8px;
 }
-.title_c38106, .leading_c38106, .trailing_c38106, .winButtons_c38106 { /* Titlebar */
+.title_3zSH5d, .leading_3zSH5d, .trailing_3zSH5d, .winButtons_3zSH5d { /* Titlebar */
   display: var(--title-bar-icon);
 }
-.sidebarListRounded__5e434 { /* Remove sidebar backdrop-filter    WHO PUTS BACKDROP FILTER HERE?? */
+.sidebarListRounded_pog62O { /* Remove sidebar backdrop-filter    WHO PUTS BACKDROP FILTER HERE?? */
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
 }
-.panels__5e434, .container__37e49 { /*User Profile*/ 
+.panels_pog62O, .container_g6VwXp { /*User Profile*/ 
   background: var(--status-panel) !important;
 }
-.stackedBars__74017 { /* Reply Bar */
+.stackedBars_2x8-Qn { /* Reply Bar */
   background: transparent;
 }
-.container_d08938 { /* Discovery header fix */
+.container_67Xl1N { /* Discovery header fix */
   padding-top: var(--custom-channel-header-height);
 }
-.overlay__8a7fc { /* Discovery header fix */
+.overlay_Y0eJLL { /* Discovery header fix */
   top: 0px;
 }
-.outer_bf1984 { /* Activity Card */
+.outer_ERB-Vv { /* Activity Card */
   background-color: var(--background-primary); 
 }
 .user-profile-sidebar { /* User Profile sidebar */
   background: var(--background-primary);
 }
-.embedFull__623de { /* Embed */
+.embedFull_XyW1ZT { /* Embed */
   background: var(--background-primary);
 }
 
@@ -258,6 +258,6 @@ body{
 }
 
 /* Fix semicolon bug */
-.app_a3002d {
+.app_YRXZu0 {
   color: transparent;
 }
