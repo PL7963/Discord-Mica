@@ -12,7 +12,6 @@
   --dark-button-font-color: white;
   --dark-dm-about: rgba(0,0,0,0.4);
   --dark-background-accent: rgba(50,50,50,0.9);
-  --dark-status-panel: rgba(30,30,30,0.4);
 
   /*Light mode*/
   --light-bg: transparent;
@@ -27,7 +26,6 @@
   --light-button-font-color: black;
   --light-dm-about: rgba(255,255,255,0.35);
   --light-background-accent: rgba(160,160,160,0.9);
-  --light-status-panel: rgba(255,255,255,0.4);
   
   /* Titlebar */
   --custom-app-top-bar-height: calc(24px + var(--space-sm)); 
@@ -66,7 +64,6 @@
   --button-font-color: var(--dark-button-font-color);
   --dm-about: var(--dark-dm-about);
   --background-accent: var(--dark-background-accent);
-  --status-panel: var(--dark-status-panel);
 } 
 .theme-light{
   --app-bg: var(--light-bg); 
@@ -101,7 +98,6 @@
   --button-font-color: var(--light-button-font-color);
   --dm-about: var(--light-dm-about);
   --background-accent: var(--light-background-accent);
-  --status-panel: var(--light-status-panel);
 }
 
 .app_QbT-Jy,
@@ -119,7 +115,6 @@
 .visual-refresh .clickable_f37cb1, .visual-refresh .hasBanner_XH4OpX .header_XH4OpX, /*Server name*/
 :where(.visual-refresh) .themedBackground_2x8-Qn, /*Server Textarea*/
 .visual-refresh .container_BkGrJJ, /* Forum */
-.panels_pog62O, .container_g6VwXp, /*User Profile*/
 .scroller_jkJlMe, .container_GQJi50, .theme-light .gradient_-6JdM0, .backdrop_Y0eJLL /*Discovery*/,
 .visual-refresh .contentRegionScroller_jnk11m, .visual-refresh .sidebarRegionScroller_jnk11m, .visual-refresh .standardSidebarView_jnk11m, .contentRegion_jnk11m, .layer_Fd0FEH /*Settings*/, 
 .fieldList_a9178b,
@@ -222,9 +217,6 @@
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
 }
-.panels_pog62O, .container_g6VwXp { /*User Profile*/ 
-  background: var(--status-panel) !important;
-}
 .stackedBars_2x8-Qn { /* Reply Bar */
   background: transparent;
 }
@@ -242,6 +234,9 @@
 }
 .embedFull_XyW1ZT { /* Embed */
   background: var(--background-primary);
+}
+.panels_pog62O { /* User status panel fix, use original color from --background-base-low so it won't get override */
+    background: var(--background-gradient-highest, color-mix(in oklab,var(--neutral-66) 100%,var(--custom-theme-base-color,#000) var(--custom-theme-base-color-amount,0%)));
 }
 
 /*meow*/
