@@ -11,12 +11,7 @@
 * ![MicaForEveryone](https://github.com/MicaForEveryone/MicaForEveryone) (For Mica backdrop)
 
 ## Get Started
-### For BetterDiscord
-1. Add Discord process to MicaForEveryone and set backdrop type to Mica
-2. Enable transparency in BetterDiscord settings
-
-### For Vencord
-1. Select Mica material at the bottom of Vencord settings **(Transparency option is not required, enabling transparency will make Discord missing window animation)**
+1. Select Mica material at the bottom of BD/Vencord settings **(Transparency option is not required, enabling transparency will make Discord missing window animation)**
 2. Restart Discord
 
 That's it :D
