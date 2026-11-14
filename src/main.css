@@ -64,6 +64,7 @@
   --button-font-color: var(--dark-button-font-color);
   --dm-about: var(--dark-dm-about);
   --background-accent: var(--dark-background-accent);
+  --status-panel: var(--background-gradient-highest, color-mix(in oklab,var(--neutral-66) 100%,var(--custom-theme-base-color,#000) var(--custom-theme-base-color-amount,0%)));
 } 
 .theme-light{
   --app-bg: var(--light-bg); 
@@ -98,6 +99,7 @@
   --button-font-color: var(--light-button-font-color);
   --dm-about: var(--light-dm-about);
   --background-accent: var(--light-background-accent);
+  --status-panel: var(--background-gradient-highest, color-mix(in oklab,var(--neutral-2) 100%,var(--custom-theme-base-color,#000) var(--custom-theme-base-color-amount,0%)));
 }
 
 .app_QbT-Jy,
@@ -236,7 +238,7 @@
   background: var(--background-primary);
 }
 .panels_pog62O { /* User status panel fix, use original color from --background-base-low so it won't get override */
-    background: var(--background-gradient-highest, color-mix(in oklab,var(--neutral-66) 100%,var(--custom-theme-base-color,#000) var(--custom-theme-base-color-amount,0%)));
+    background: var(--status-panel);
 }
 
 /*meow*/
